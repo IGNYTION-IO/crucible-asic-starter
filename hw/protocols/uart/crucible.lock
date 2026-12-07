@@ -33,8 +33,8 @@
           "version": "2.0"
         },
         {
-          "artifact_id": "igny_linux-x64_iverilog_14.0.0.0.tar.gz",
-          "checksum": "sha256:ea8c88407f03105163c70d03bba56a68b527188c7cf9437aa009048e74182216",
+          "artifact_id": "igny_linux-x64_iverilog_14.0.0.1.tar.gz",
+          "checksum": "sha256:dc30fa880abdbc4268ce90fa6ae568afa1089a975ed1e03af3e056c6c5b2df8b",
           "enabled": true,
           "name": "iverilog",
           "platform": "linux-x86_64",
@@ -129,8 +129,8 @@
       "stack": "default",
       "tools": [
         {
-          "artifact_id": "igny_linux-x64_iverilog_14.0.0.0.tar.gz",
-          "checksum": "sha256:ea8c88407f03105163c70d03bba56a68b527188c7cf9437aa009048e74182216",
+          "artifact_id": "igny_linux-x64_iverilog_14.0.0.1.tar.gz",
+          "checksum": "sha256:dc30fa880abdbc4268ce90fa6ae568afa1089a975ed1e03af3e056c6c5b2df8b",
           "enabled": true,
           "name": "iverilog",
           "platform": "linux-x86_64",
